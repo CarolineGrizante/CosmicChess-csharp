@@ -4,13 +4,13 @@
 
 ---
 
-## 🌌 Sobre o jogo
+## Sobre o jogo
 
 O jogo segue as **regras tradicionais do xadrez**, mas apresenta uma ambientação única, com visual e atmosfera inspirados no cosmos. Cada partida é uma batalha intergaláctica entre mentes estratégicas.
 
 ---
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
 - C#
 - WPF (.NET)
@@ -18,7 +18,7 @@ O jogo segue as **regras tradicionais do xadrez**, mas apresenta uma ambientaç�
 
 ---
 
-## 🚀 Como jogar
+## Como jogar
 
 ### Pré-requisitos
 
