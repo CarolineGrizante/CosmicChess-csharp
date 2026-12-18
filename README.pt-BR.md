@@ -1,4 +1,4 @@
-<h1 align="center">♟️ Cosmic Chess </h1>
+<h1 align="center">♟️ Jogo de Xadrez espacial </h1>
 
 <p align="center">
   <strong>Cosmic Chess</strong> é um jogo de xadrez com tema espacial, desenvolvido em <strong>C#</strong> com <strong>WPF (Windows Presentation Foundation)</strong>. Ele traz a estratégia clássica do xadrez para um cenário cósmico, onde cada peça representa galáxias do universo. Ideal para quem ama xadrez e também é fã do espaço!
